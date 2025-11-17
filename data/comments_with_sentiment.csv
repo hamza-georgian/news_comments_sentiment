@@ -1,0 +1,6 @@
+comment_id,article_id,comment_text,sentiment,sentiment_confidence,model_used,classified_at
+1,1001,This government has completely failed us; I'm so tired of their excuses.,negative,0.95,gemini-2.0-flash,2025-11-17T01:54:00.030618
+2,1001,Great article! Really balanced and informative.,positive,0.95,gemini-2.0-flash,2025-11-17T01:54:00.030618
+3,1002,"I don't care about politics anymore, it's all the same.",neutral,0.8,gemini-2.0-flash,2025-11-17T01:54:00.030618
+4,1003,"The new policy will help a lot of families, this is a good step.",positive,0.95,gemini-2.0-flash,2025-11-17T01:54:00.030618
+5,1003,"This is the worst idea I've ever heard, total disaster.",negative,0.95,gemini-2.0-flash,2025-11-17T01:54:00.030618

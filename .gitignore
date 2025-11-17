@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (API keys)
+.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (keep only raw input if you want)
+data/news_comments_with_sentiment_gemini.csv
